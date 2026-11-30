@@ -9,10 +9,12 @@ Standard library only; no network, no clock, no randomness.
 import os
 import sys
 
-ENTRY = (
-    "Can't make the meeting \u2014 my Wi-Fi only works in the bathroom now, "
-    "and I'm not taking this call from the toilet."
-)
+# The excuse has two beats: the setup (where the Wi-Fi works now), then
+# the refusal (where this call is definitely NOT happening).
+SETUP = "Can't make the meeting \u2014 my Wi-Fi only works in the bathroom now, "
+REFUSAL = "and I'm not taking this call from the toilet."
+
+ENTRY = SETUP + REFUSAL
 
 
 def main() -> int:
